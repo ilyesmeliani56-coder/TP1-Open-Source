@@ -8,5 +8,5 @@ Ce dépôt a été créé dans le cadre du **Travail Pratique 1 (TP1)**. Il regr
 
 ---
 
-**Auteur :** YAHYA MELIANI  
+**Auteur :** YAHYA MELIANI. NEGRACH ZINEB HADJER  
 **Module :** Sciences de l'environnement / Outils numériques
